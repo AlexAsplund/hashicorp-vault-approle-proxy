@@ -1,0 +1,15 @@
+# HashiCorp Vault Configuration
+VAULT_ADDR=https://vault.example.com:8200
+VAULT_ROLE_ID=your-role-id-here
+VAULT_SECRET_ID=your-secret-id-here
+
+# Optional: Vault Enterprise Namespace (default: root namespace)
+# VAULT_NAMESPACE=my-namespace
+
+# Skip SSL verification (use only for development/testing)
+# VAULT_SKIP_VERIFY=true
+
+# Proxy Configuration
+# PROXY_HOST=127.0.0.1  # Default: localhost only
+# PROXY_PORT=8100       # Default: 8100
+
